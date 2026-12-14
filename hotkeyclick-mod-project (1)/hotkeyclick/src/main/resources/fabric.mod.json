@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hotkeyclick",
+  "version": "${version}",
+  "name": "Hotkey Click",
+  "description": "수식키를 누른 채 4/5/R을 누르면 즉시 우클릭합니다.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.hotkeyclick.HotkeyClickClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
